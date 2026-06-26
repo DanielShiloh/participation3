@@ -9,8 +9,8 @@ import random
 
 class Die:
 
-    def __init__(self, sides):
-        """Represents a die with [sides] sides"""
+    def __init__(self, sides=6):
+        """Represents a die with [sides] sides, default 6"""
         self.sides = sides
     
     def roll_die(self):
@@ -18,9 +18,14 @@ class Die:
         result = random.randint(1, self.sides)
         print(result)
 
-#create n-sided die
-my_die = Die(sides=6)
-
-#roll 10 times
+d6 = Die(sides=6)
 for roll in range(10):
-    my_die.roll_die()
+    d6.roll_die()
+
+d10 = Die(sides=10)
+for roll in range(10):
+    d10.roll_die()
+
+d20 = Die(sides=20)
+for roll in range(10):
+    d20.roll_die()
