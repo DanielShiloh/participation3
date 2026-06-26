@@ -15,8 +15,12 @@ class Die:
     
     def roll_die(self):
         """Prints a random number, 1 to [sides]"""
-        print()
+        result = random.randint(1, self.sides)
+        print(result)
 
 #create n-sided die
+my_die = Die(sides=6)
 
 #roll 10 times
+for roll in range(10):
+    my_die.roll_die()
